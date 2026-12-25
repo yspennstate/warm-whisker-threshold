@@ -1,5 +1,7 @@
 # The whisker threshold for WARM graphs with equal rates
 
+Zenodo: [doi:10.5281/zenodo.24707995](https://doi.org/10.5281/zenodo.24707995) (all versions).
+
 Yitzchak Shmalo
 
 In the WARM model of van der Hofstad, Holmes, Kuznetsov and Ruszel, each vertex of a finite graph fires at Poisson
